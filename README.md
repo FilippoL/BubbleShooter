@@ -1,6 +1,6 @@
 # BubbleShooter
 
-Remake of the old Bubble Trouble, written in C++ with SDL2 (2017). It has a normal mode, an arcade mode and high score tables. Move with the left and right arrows, `P` pauses, `Esc` leaves.
+Remake of the old Bubble Trouble, written in C++ with SDL2 (2017). It has a normal mode, an arcade mode and high score tables. Move with the left and right arrows, shoot with `Tab`, `P` pauses, `Esc` leaves.
 
 Status: finished student project, not maintained.
 
