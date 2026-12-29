@@ -1,16 +1,28 @@
 # BubbleShooter
-Remake of the old Bubble Trouble
 
-Makes use of SDL library and of the Handmade engine*.
+Remake of the old Bubble Trouble, written in C++ with SDL2 (2017). It has a normal mode, an arcade mode and high score tables. Move with the left and right arrows, `P` pauses, `Esc` leaves.
 
+Status: finished student project, not maintained.
 
-*About the engine:
-For more info / help / queries, please contact me on any of the channels below :
+## Building
 
-Web     : karstenvermeulen.com
-Email   : djkarstenv@gmail.com
-Twitter : @KarstensCorner
+Windows only (`windows.h`). Needs SDL2, SDL2_image, SDL2_mixer, SDL2_ttf and GLM. The repository has no project file or build script, and the `Assets/` folder referenced by `Settings.txt` is not committed, so it cannot be run from a clone as it is.
 
+## Layout
 
+- `Main.cpp`, `Game.*`: entry point and main loop
+- `*State.*`, `NormalMode.*`, `ArcadeMode.*`: screens and modes
+- `Player.*`, `Ball.*`, `Bullet.*`: game objects
+- `Settings.txt`: asset paths and tuning values
 
-Thank you for your support!
+## Credits
+
+Makes use of the SDL library and of the Handmade engine by Karsten Vermeulen, whose file headers allow free use and changes. For questions about the engine:
+
+- Web: karstenvermeulen.com
+- Email: djkarstenv@gmail.com
+- Twitter: @KarstensCorner
+
+## Licence
+
+[GPL-3.0](LICENSE)
